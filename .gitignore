@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# IDE / Editor
+.idea/
+.vscode/
+.history/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Large raw data (local only)
+brca_data/
+balanced_data/
+brca_cart.json
+
+# Generated datasets (local only)
+dataset_counts.csv
+dataset_labels.csv
+dataset_counts_balanced.csv
+dataset_labels_balanced.csv
+protein_analysis.csv
+protein_analysis_balanced.csv
+
+# Generated model artifacts / outputs
+artifacts/
+artifacts_test/
+artifacts_holdout/
+artifacts_holdout_test/
+ml_outputs/
+ml_outputs_cv_test/
+
+# Generated reports
+report.txt
+report_balanced.txt
+report_cv_test.txt
+ml_report.txt
+protein_analysis_report.md
+protein_analysis_balanced_report.md
